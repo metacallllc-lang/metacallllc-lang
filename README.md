@@ -37,10 +37,12 @@ supports. That is the infrastructure I’m building in public.
 ## Where it stands — November 21, 2026
 
 <a href="https://github.com/metacallllc-lang/hermes-autonomous-company">
-  <img src="https://github.com/metacallllc-lang/hermes-autonomous-company/raw/main/assets/command-center-overview-2026-11-16.jpg" alt="Hermes Command Center on November 16, the company's read-only operations dashboard (financial tiles and email content blurred)" width="100%">
+  <img src="https://github.com/metacallllc-lang/hermes-autonomous-company/raw/main/assets/command-center-overview-2026-11-16.jpg" alt="The VEXO Command Center (then named Hermes Command Center) on November 16, the company's read-only operations dashboard (financial tiles and email content blurred)" width="100%">
 </a>
 
 I’m focusing MetaBot on one independently verified paid customer and accepted delivery. The first CRO handoff ran and failed result verification. The weekly scorecard shows zero verified customer payments and zero deliveries.
+
+On November 23 the dashboard, now the **VEXO Command Center**, was checked panel by panel against its sources and corrected, social publishing was restored, and revenue and marketing executives now act every three hours. [Read the November 23 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/VEXO_DASHBOARD_REVIEW_2026-11-23.md).
 
 Two scheduled wakes confirmed that the repaired scheduler can record a blocked gateway admission and preserve work without making a model call. Gateway reconciliation and the commercial milestone are still open. [Read the November 21 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/FIRST_CUSTOMER_AND_ADMISSION_2026-11-21.md).
 
