@@ -37,10 +37,12 @@ supports. That is the infrastructure I’m building in public.
 ## Where it stands — November 24, 2026
 
 <a href="https://github.com/metacallllc-lang/hermes-autonomous-company">
-  <img src="https://github.com/metacallllc-lang/hermes-autonomous-company/raw/main/assets/command-center-overview-2026-11-16.jpg" alt="The VEXO Command Center (then named Hermes Command Center) on November 16, the company's read-only operations dashboard (financial tiles and email content blurred)" width="100%">
+  <img src="https://github.com/metacallllc-lang/hermes-autonomous-company/raw/main/assets/command-center-overview-2026-11-24.jpg" alt="The VEXO Command Center on November 24: the company's read-only operations dashboard (cash, spend, credit and target figures withheld; veto notices omitted)" width="100%">
 </a>
 
 I’m focusing MetaBot on one independently verified paid customer and accepted delivery. The first CRO handoff ran and failed result verification. The weekly scorecard shows zero verified customer payments and zero deliveries.
+
+On November 24 the company’s loop code was also run through randomized scenarios in an isolated simulator. Before repairs 42 of 120 broke a rule; after them, none of the first 1,082 of a 2,000-scenario run did. It does not cover real marketplace pages, email or delivery. [Read the simulator evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/SCENARIO_SIMULATOR_2026-11-24.md).
 
 On November 24 the causes of stalled executives and slow marketplace replies were found and repaired; some repairs have been seen working live and the rest have passed tests only. No customer or revenue is claimed. [Read the November 24 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/RUNTIME_RECOVERY_AND_REPLY_SPEED_2026-11-24.md).
 
