@@ -34,13 +34,15 @@ supports. That is the infrastructure I’m building in public.
 | [Hermes Agent fork](https://github.com/metacallllc-lang/hermes-agent) | Scoped build, Windows runtime, provider and test repairs, with upstream attribution. |
 | [Current evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/PUBLIC_EVIDENCE_INDEX.md) | Dated results and the work still ahead. |
 
-## Where it stands — November 21, 2026
+## Where it stands — November 24, 2026
 
 <a href="https://github.com/metacallllc-lang/hermes-autonomous-company">
   <img src="https://github.com/metacallllc-lang/hermes-autonomous-company/raw/main/assets/command-center-overview-2026-11-16.jpg" alt="The VEXO Command Center (then named Hermes Command Center) on November 16, the company's read-only operations dashboard (financial tiles and email content blurred)" width="100%">
 </a>
 
 I’m focusing MetaBot on one independently verified paid customer and accepted delivery. The first CRO handoff ran and failed result verification. The weekly scorecard shows zero verified customer payments and zero deliveries.
+
+On November 24 the causes of stalled executives and slow marketplace replies were found and repaired; some repairs have been seen working live and the rest have passed tests only. No customer or revenue is claimed. [Read the November 24 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/RUNTIME_RECOVERY_AND_REPLY_SPEED_2026-11-24.md).
 
 On November 23 the dashboard, now the **VEXO Command Center**, was checked panel by panel against its sources and corrected, social publishing was restored, and revenue and marketing executives now act every three hours. [Read the November 23 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/VEXO_DASHBOARD_REVIEW_2026-11-23.md).
 
