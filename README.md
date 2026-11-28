@@ -34,6 +34,10 @@ supports. That is the infrastructure I’m building in public.
 | [Hermes Agent fork](https://github.com/metacallllc-lang/hermes-agent) | Scoped build, Windows runtime, provider and test repairs, with upstream attribution. |
 | [Current evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/PUBLIC_EVIDENCE_INDEX.md) | Dated results and the work still ahead. |
 
+## Where it stands — November 28, 2026
+
+The live Command Center showed a healthy authorized gateway and an available CEO route. The latest cycle reported stagnation, with zero active executive assignments at the checkpoint. I’m still working toward the first independently verified paid customer and accepted delivery. [Dashboard checkpoint](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
+
 ## Where it stands — November 24, 2026
 
 <a href="https://github.com/metacallllc-lang/hermes-autonomous-company">
@@ -48,7 +52,7 @@ On November 24 the causes of stalled executives and slow marketplace replies wer
 
 On November 23 the dashboard, now the **VEXO Command Center**, was checked panel by panel against its sources and corrected, social publishing was restored, and revenue and marketing executives now act every three hours. [Read the November 23 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/VEXO_DASHBOARD_REVIEW_2026-11-23.md).
 
-Two scheduled wakes confirmed that the repaired scheduler can record a blocked gateway admission and preserve work without making a model call. Gateway reconciliation and the commercial milestone are still open. [Read the November 21 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/FIRST_CUSTOMER_AND_ADMISSION_2026-11-21.md).
+Two scheduled wakes confirmed that the repaired scheduler can record a blocked gateway admission and preserve work without making a model call. Gateway reconciliation and the commercial milestone were open at that checkpoint. [Read the November 21 evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/FIRST_CUSTOMER_AND_ADMISSION_2026-11-21.md).
 
 ## Build with me
 
