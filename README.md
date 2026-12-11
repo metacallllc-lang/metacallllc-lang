@@ -34,6 +34,10 @@ supports. That is the infrastructure I’m building in public.
 | [Hermes Agent fork](https://github.com/metacallllc-lang/hermes-agent) | Scoped build, Windows runtime, provider and test repairs, with upstream attribution. |
 | [Current evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/PUBLIC_EVIDENCE_INDEX.md) | Dated results and the work still ahead. |
 
+## Where it stands — December 11, 2026
+
+The company now runs up to eight revenue lanes at once, scored every wake, and a new guard recovers the gateway when its governance plugin fails to load. Hermes runs v1.0.0. I’m still working toward the first independently verified paid customer and accepted delivery. [Operations update](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/OPERATIONS_UPDATE_2026-12-11.md).
+
 ## Where it stands — November 28, 2026
 
 The live Command Center showed a healthy authorized gateway and an available CEO route. The latest cycle reported stagnation, with zero active executive assignments at the checkpoint. I’m still working toward the first independently verified paid customer and accepted delivery. [Dashboard checkpoint](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
